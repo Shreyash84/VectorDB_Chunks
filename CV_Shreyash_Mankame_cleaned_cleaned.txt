@@ -1,0 +1,58 @@
+SHREYASH MANKAME
+Pune  mankame84gmail.com Linkedin.cominshreyash GitHubShreyash  (91)8412823917
+Full Stack Developer  Javascript  React  Node  MongoDB  AI Tools
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience building scalable MERN stack applications. Experienced in integrating
+OAuth, JWT, and deploying on AWSDocker. Recently exploring AI tools (n8n, Bolt, Cursor) to build automation and
+intelligent interfaces.
+WORK EXPERIENCE
+Evincera - Pune, Full Stack Developer July 2024 - Present
+ Led the development of an influencer marketing platform, boosting brand-influencer collaborations using the MERN
+stack.
+ Created a smooth onboarding process for over 100 influencers and brands by implementing secure authentication
+methods, including JSON Web Token and Google 1-tap Login, ensuring data security and user verification.
+ Developed and optimized a mobile-responsive user interface, providing a consistent and engaging experience across
+various devices and screen sizes.
+ Added analytics features that increased campaign tracking efficiency by 30, allowing brands to monitor influencer
+performance and engagement metrics effectively.
+ Tech Stack - React.js, Node.js, Express.js, MongoDB, Redux, JavaScript
+PROJECTS
+CMS-Portfolio - Web App (Live - shreyash-portfolio) Dec 2024 - Jan 2025
+ Built a CMS-based portfolio website using React.js and Sanity.io, allowing users with 0 coding knowledge to manage
+their portfolios.
+ Crafted an intuitive interface for seamless navigation and content management, facilitating the addition, editing, and
+removal of projects, skills, work experience, and testimonials.
+ Tech Stack - React.js, JavaScript, HTML, Sass, Framer-motion, Sanity.io
+Memories App - Web App (Live - cinos-memories) Sep 2023 - Dec 2023
+ Architected and deployed a feature-rich social media platform using the MERN stack.
+ Engineered robust user authentication mechanisms utilizing JSON Web Token and Google 1-tap Login, maintaining
+security measures with post-validation checks and ensuring data integrity.
+ Optimized a mobile-responsive design interface, guaranteeing a consistent and engaging user experience across
+various devices and screen sizes.
+ Tech Stack - React.js, Node.js, Express.js, MongoDB, Redux, JavaScript, Render, Netlify
+Anonymity - Web App (github.comAnonymity) July 2023 - Aug 2023
+ Developed a secure authentication module showcasing password hashing, session handling, and user management to
+demonstrate security best practices in MERN-based applications.
+ The primary objective is to enhance understanding and proficiency in implementing these essential components.
+ Tech Stack - React.js, Node.js, Express.js, MongoDB, JavaScript, Netlify
+SKILLS
+ Programming Languages: Proficient in JavaScript(React, NodeJs), Python, Linux, C, C
+ Front End Development: React.js, Redux, JavaScript, HTML5, CSS, Sass, Material UI
+ Back End Development: Node.js, Express.js
+ DatabasesTools: MySQL, MongoDB, Git, GitHub
+ AutomationNo-Code Tools: n8n, Cursor, Bolt, Lovable, MCP Servers, LLMs
+ Networking: SSL concepts, TCPIP fundamentals
+ Virtualization and Deployment: Docker, Containers, VMware, AWS(EC2), Render, Netlify
+ Identity and Access Management: SAML, SSO, OAuth 2.0, JWT
+ Fundamentals: Object-oriented programming, DBMS, Data Structures, and Algorithms
+EDUCATION
+MIT-WPU Pune Aug 2018 - May 2022
+Bachelor of Technology CGPA : 8.95
+Ashok Vidyalaya Pune Aug 2016 - May 2018
+Computer Science Percentile : 76
+ACCOMPLISHMENTS
+ Achieved certification in The Complete 2023 Web Development Bootcamp, Certificate.
+ Completed over 100 Python coding challenges on the Hackerrank platform.
+ Complete Cyber Security Course: Hackers Exposed! - Udemy.
+ Successfully analyzed and traded financial markets for 3 years, leveraging technical and fundamental
+analysis to identify profitable opportunities.
